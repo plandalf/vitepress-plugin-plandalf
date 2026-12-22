@@ -6,10 +6,10 @@ The browser loads Plandalf’s script at `https://<host>/js/plandalf-sdk.js` asy
 
 ## Install
 
-Use VitePress 1, or the version 2 alpha (tested up to alpha.21). Remove any separate Plandalf script tag. Install version 1.0.0 from the GitHub release.
+Use VitePress 1, or the version 2 alpha (tested up to alpha.21). Remove any separate Plandalf script tag.
 
 ```sh
-npm install https://github.com/plandalf/vitepress-plugin-plandalf/releases/latest/download/vitepress-plugin-plandalf-1.0.0.tgz
+npm install vitepress-plugin-plandalf
 ```
 
 In .vitepress/config.mjs, include the plugin in Vite's SSR bundle so the default theme button and its styles compile together.
