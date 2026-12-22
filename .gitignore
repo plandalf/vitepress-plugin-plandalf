@@ -1,0 +1,6 @@
+.sandbox/
+node_modules/
+*.tgz
+*.whl
+__pycache__/
+.ruff_cache/

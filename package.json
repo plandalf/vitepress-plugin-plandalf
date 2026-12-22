@@ -1,0 +1,31 @@
+{
+  "name": "vitepress-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Plandalf Buy buttons, Checkouts and Deadline timers",
+  "license": "MIT",
+  "repository": "github:plandalf/vitepress-plugin-plandalf",
+  "keywords": [
+    "vitepress",
+    "vitepress-plugin",
+    "plandalf"
+  ],
+  "files": [
+    "*.js",
+    "*.mjs",
+    "!eslint.config.mjs",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "vitepress": "^1.0.0 || ^2.0.0-alpha.1",
+    "vue": "^3.4.0"
+  },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "lint": "eslint *.js *.cjs *.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  },
+  "main": "index.mjs"
+}
